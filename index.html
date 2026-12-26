@@ -38,6 +38,8 @@ footer{padding:28px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 .js .c{opacity:0;scale:.82;transition:opacity .4s,scale .6s cubic-bezier(.34,1.56,.64,1),transform .5s var(--ios),border-color .3s}
 .js .c.pop{opacity:1;scale:1}
 @media (prefers-reduced-motion:reduce){.js .c{opacity:1;scale:1}html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js section>*{opacity:1;translate:none}}
+.c.glow{border-color:#29b6f6;box-shadow:0 0 0 2px #29b6f6,0 0 15px #29b6f6,0 0 35px #29b6f6,0 0 70px rgba(41,182,246,.8),inset 0 0 18px rgba(41,182,246,.45)}
+@media (hover:hover){.c:hover{border-color:#29b6f6;box-shadow:0 0 0 2px #29b6f6,0 0 15px #29b6f6,0 0 35px #29b6f6,0 0 70px rgba(41,182,246,.8),inset 0 0 18px rgba(41,182,246,.45)}}
 </style></head><body>
 <header><nav class="w"><a href="#home"><b>Naveed.</b></a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></div></nav></header>
 <main class="w" id="home">
@@ -62,5 +64,8 @@ footer{padding:28px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 <footer><div class="w">© 2026 Naveed Asghar</div></footer>
 <script>
 if('IntersectionObserver' in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('section').forEach(s=>o.observe(s));const p=new IntersectionObserver(es=>es.forEach(e=>{if(e.intersectionRatio>=.15)e.target.classList.add('pop');else if(!e.isIntersecting)e.target.classList.remove('pop')}),{threshold:[0,.15]});document.querySelectorAll('.c').forEach(c=>p.observe(c))}
+</script>
+<script>
+document.addEventListener('click',e=>{const card=e.target.closest('.c');document.querySelectorAll('.c').forEach(c=>c.classList.toggle('glow',c===card))});
 </script>
 </body></html>
