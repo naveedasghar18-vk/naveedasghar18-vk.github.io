@@ -5,24 +5,24 @@
 <meta name="claude:search" content="A personal portfolio page for Naveed Asghar, a software engineering student. It has about, skills, hobbies, interests and contact sections in a soft black and sky blue gradient style.">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#0a0a0a;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--text:#f2f2f2;--mute:#adadad;--red:#29b6f6;--deep:#0b6fa4}
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#e8dcc0;--card:transparent;--line:rgba(31,66,40,.35);--text:#14222e;--mute:#4c5560;--red:#2f5d3a;--deep:#1f4228}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
-body{font-family:Manrope,system-ui,sans-serif;line-height:1.65;color:var(--text);background:radial-gradient(ellipse 80% 45% at 90% 0,rgba(41,182,246,.45),transparent),radial-gradient(ellipse 70% 35% at 0 45%,rgba(20,120,180,.35),transparent),radial-gradient(ellipse 60% 30% at 80% 100%,rgba(30,140,200,.4),transparent),var(--bg)}
+body{font-family:Manrope,system-ui,sans-serif;line-height:1.65;color:var(--text);background:radial-gradient(ellipse 80% 45% at 90% 0,rgba(47,93,58,.65),transparent),radial-gradient(ellipse 70% 35% at 0 45%,rgba(60,110,70,.55),transparent),radial-gradient(ellipse 60% 30% at 80% 100%,rgba(74,124,85,.6),transparent),var(--bg)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
 .w{max-width:960px;margin:auto;padding:0 22px}
-header{position:sticky;top:env(safe-area-inset-top,0px);background:rgba(10,10,10,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:rgba(232,220,192,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
 nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 22px}
-a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #1f4228;outline-offset:3px}
 nav div{display:flex;gap:16px;font-size:.85rem;color:var(--mute)}
 .hero{padding:80px 0 60px}
 h1{font-size:clamp(2.6rem,10vw,5.2rem);line-height:1.05;font-weight:800;letter-spacing:-.03em;margin-bottom:18px}
-h1 span{display:block;background:linear-gradient(90deg,#87ceeb,var(--deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 span{display:block;background:linear-gradient(90deg,#2f5d3a,var(--deep));-webkit-background-clip:text;background-clip:text;color:transparent}
 p{color:var(--mute);max-width:58ch}
 .btn{display:inline-block;margin:24px 10px 0 0;padding:12px 22px;border-radius:40px;border:1px solid var(--line);font-weight:700}
-.red{color:#0a0a0a;background:linear-gradient(135deg,#87ceeb,var(--red));border-color:transparent}
+.red{color:#e8dcc0;background:linear-gradient(135deg,#4a7c55,var(--red));border-color:transparent}
 section{padding:52px 0;border-top:1px solid var(--line)}
-small{color:#87ceeb;font-weight:700}
+small{color:#1f4228;font-weight:700}
 h2{font-size:clamp(1.8rem,6vw,2.6rem);margin:4px 0 18px;line-height:1.2}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
 .c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;overflow-wrap:anywhere}
@@ -34,12 +34,12 @@ footer{padding:28px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 .js section>*{opacity:0;translate:0 30px;transition:opacity .8s var(--ios),translate .8s var(--ios)}
 .js section.in>*{opacity:1;translate:0 0}.js section.in>.g{transition-delay:.12s}
 .btn,a.c,div.c{transition:transform .5s var(--ios),border-color .3s}
-.c:hover{transform:translateY(-6px);border-color:rgba(41,182,246,.6)}.btn:hover{transform:scale(1.05)}.btn:active,a.c:active{transform:scale(.96)}
+.c:hover{transform:translateY(-6px);border-color:rgba(47,93,58,.6)}.btn:hover{transform:scale(1.05)}.btn:active,a.c:active{transform:scale(.96)}
 .js .c{opacity:0;scale:.82;transition:opacity .4s,scale .6s cubic-bezier(.34,1.56,.64,1),transform .5s var(--ios),border-color .3s}
 .js .c.pop{opacity:1;scale:1}
 @media (prefers-reduced-motion:reduce){.js .c{opacity:1;scale:1}html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js section>*{opacity:1;translate:none}}
-.c.glow{border-color:#29b6f6;box-shadow:0 0 0 2px #29b6f6,0 0 15px #29b6f6,0 0 35px #29b6f6,0 0 70px rgba(41,182,246,.8),inset 0 0 18px rgba(41,182,246,.45)}
-@media (hover:hover){.c:hover{border-color:#29b6f6;box-shadow:0 0 0 2px #29b6f6,0 0 15px #29b6f6,0 0 35px #29b6f6,0 0 70px rgba(41,182,246,.8),inset 0 0 18px rgba(41,182,246,.45)}}
+.c.glow{border-color:#2f5d3a;box-shadow:0 0 0 2px #2f5d3a,0 0 15px #2f5d3a,0 0 35px #2f5d3a,0 0 70px rgba(47,93,58,.8),inset 0 0 18px rgba(47,93,58,.45)}
+@media (hover:hover){.c:hover{border-color:#2f5d3a;box-shadow:0 0 0 2px #2f5d3a,0 0 15px #2f5d3a,0 0 35px #2f5d3a,0 0 70px rgba(47,93,58,.8),inset 0 0 18px rgba(47,93,58,.45)}}
 </style></head><body>
 <header><nav class="w"><a href="#home"><b>Naveed.</b></a><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></div></nav></header>
 <main class="w" id="home">
